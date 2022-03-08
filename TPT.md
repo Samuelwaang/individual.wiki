@@ -1,0 +1,3 @@
+## 5.1
+1. Email/text (communication digitally): This allows a lot of people to contact each other from almost anywhere in the world. From digital communication, people don't have to wait to send mail or have to go talk to people face to face anymore. A downside of this is that this allows people too easily to just stay home and not talk to people in person. This can also be dangerous to some people if for example a child is talking to a stranger.
+2. Self-driving cars: This can be very convenient for people as they won't have to be manually driving the car, allowing them to maybe pay attention to something else. This also may make the roads safer, as this will prevent bad drivers or drunk drivers.  
